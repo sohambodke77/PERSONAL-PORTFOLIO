@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soham Anil Bodke | Data Science Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<!-- NAV -->
+<nav>
+  <div class="logo">Soham Bodke.</div>
+  <ul class="nav-links">
+    <li><a href="#home"><span class="nav-icon"><i class="fas fa-house"></i></span>Home</a></li>
+    <li><a href="#about"><span class="nav-icon"><i class="fas fa-user"></i></span>About</a></li>
+    <li><a href="#skills"><span class="nav-icon"><i class="fas fa-code"></i></span>Skills</a></li>
+    <li><a href="#projects"><span class="nav-icon"><i class="fas fa-folder"></i></span>Projects</a></li>
+    <li><a href="#achievements"><span class="nav-icon"><i class="fas fa-trophy"></i></span>Awards</a></li>
+    <li><a href="#contact"><span class="nav-icon"><i class="fas fa-envelope"></i></span>Contact</a></li>
+  </ul>
+  <div class="hamburger" onclick="this.classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+ 
+<!-- HERO -->
+<section id="home">
+  <div class="bubbles">
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <i class="fas fa-graduation-cap"></i> MIT Academy of Engineering, Pune
+    </div>
+    <h1 class="hero-name">Hi, I'm <span>Soham</span><br>Anil Bodke</h1>
+    <p class="hero-tagline"><i class="fas fa-chart-bar" style="margin-right:6px;"></i>Data Science Student | Aspiring Data Scientist</p>
+    <p class="hero-intro">Passionate about turning raw data into meaningful insights. Currently pursuing Data Science at MITAOE, exploring the intersection of analytics, machine learning, and visual storytelling.</p>
+    <div class="hero-btns">
+      <a href="#" class="btn-primary"><i class="fas fa-download"></i> Download Resume</a>
+      <a href="#contact" class="btn-outline"><i class="fas fa-paper-plane"></i> Contact Me</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="orbit-wrap">
+      <div class="orbit-photo">
+        <img src="YOUR_PHOTO_URL_HERE" alt="Soham Anil Bodke">
+        <div class="orbit-glow"></div>
+      </div>
+      <div class="orbit-ring ring1">
+        <div class="orbit-dot od1"><i class="fab fa-python"></i><span>Python</span></div>
+      </div>
+      <div class="orbit-ring ring2">
+        <div class="orbit-dot od2"><i class="fas fa-chart-pie"></i><span>Tableau</span></div>
+        <div class="orbit-dot od3"><i class="fab fa-html5"></i><span>HTML</span></div>
+      </div>
+      <div class="orbit-ring ring3">
+        <div class="orbit-dot od4"><i class="fas fa-microchip"></i><span>Arduino</span></div>
+        <div class="orbit-dot od5"><i class="fas fa-database"></i><span>Data</span></div>
+        <div class="orbit-dot od6"><i class="fab fa-java"></i><span>Java</span></div>
+      </div>
+      <div class="orbit-particle op1"></div>
+      <div class="orbit-particle op2"></div>
+      <div class="orbit-particle op3"></div>
+      <div class="orbit-particle op4"></div>
+      <div class="orbit-particle op5"></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ABOUT -->
+<section id="about">
+  <div class="bubbles">
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div>
+  </div>
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="profile-ring">
+          <div class="profile-inner"><img src="YOUR_PHOTO_URL_HERE" alt="Soham Anil Bodke" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-num">4+</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">7+</div>
+            <div class="stat-label">Skills</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">2025</div>
+            <div class="stat-label">Batch</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal reveal-d2">
+        <div class="section-tag"><i class="fas fa-user-circle"></i> About Me</div>
+        <h2 class="section-title">Passionate <span>Data</span> Enthusiast</h2>
+        <div class="divider"></div>
+        <p>I'm Soham Anil Bodke, a Data Science student at MIT Academy of Engineering, Pune. I have a strong curiosity for data and its real-world applications — from analyzing patterns to building dashboards and automating hardware solutions.</p>
+        <p>I believe every dataset tells a story, and I'm here to decode it. Whether it's Python scripting, building Tableau visualizations, or experimenting with Arduino sensors, I love bridging the gap between data and actionable insights.</p>
+        <div class="about-chips">
+          <span class="chip"><i class="fab fa-python"></i> Python</span>
+          <span class="chip"><i class="fas fa-chart-bar"></i> Tableau</span>
+          <span class="chip"><i class="fas fa-microchip"></i> Arduino</span>
+          <span class="chip"><i class="fab fa-html5"></i> HTML/CSS</span>
+          <span class="chip"><i class="fas fa-database"></i> Data Analysis</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- SKILLS -->
+<section id="skills">
+  <div class="bubbles">
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div>
+  </div>
+  <div class="section-inner">
+    <div class="section-tag reveal"><i class="fas fa-code"></i> My Toolkit</div>
+    <h2 class="section-title reveal reveal-d1">Skills &amp; <span>Expertise</span></h2>
+    <div class="divider reveal reveal-d2"></div>
+    <p class="section-desc reveal reveal-d2">A blend of technical and interpersonal skills that help me build great data-driven solutions and collaborate effectively.</p>
+    <div class="skills-layout">
+      <div class="skills-col reveal reveal-d2">
+        <h3><i class="fas fa-laptop-code"></i> Technical Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-card"><span class="sk-dot"></span>Python</div>
+          <div class="skill-card"><span class="sk-dot"></span>C Language</div>
+          <div class="skill-card purple"><span class="sk-dot purple"></span>Java (Basic)</div>
+          <div class="skill-card"><span class="sk-dot"></span>HTML</div>
+          <div class="skill-card"><span class="sk-dot"></span>CSS</div>
+          <div class="skill-card mint"><span class="sk-dot mint"></span>Excel</div>
+          <div class="skill-card mint"><span class="sk-dot mint"></span>Tableau</div>
+          <div class="skill-card purple"><span class="sk-dot purple"></span>Arduino</div>
+        </div>
+      </div>
+      <div class="skills-col reveal reveal-d3">
+        <h3><i class="fas fa-users"></i> Soft Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-card pink"><span class="sk-dot pink"></span>Communication</div>
+          <div class="skill-card pink"><span class="sk-dot pink"></span>Teamwork</div>
+          <div class="skill-card pink"><span class="sk-dot pink"></span>Problem Solving</div>
+          <div class="skill-card mint"><span class="sk-dot mint"></span>Critical Thinking</div>
+          <div class="skill-card"><span class="sk-dot"></span>Adaptability</div>
+          <div class="skill-card"><span class="sk-dot"></span>Time Management</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="bubbles">
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div>
+  </div>
+  <div class="section-inner">
+    <div class="section-tag reveal"><i class="fas fa-folder-open"></i> My Work</div>
+    <h2 class="section-title reveal reveal-d1">Featured <span>Projects</span></h2>
+    <div class="divider reveal reveal-d1"></div>
+    <p class="section-desc reveal reveal-d2">A collection of projects that reflect my passion for data, hardware, and creative problem solving.</p>
+    <div class="projects-grid">
+      <div class="project-card reveal reveal-d1">
+        <div class="proj-icon b1">🚗</div>
+        <div class="proj-title">Vehicle Speed Detection Sensor</div>
+        <div class="proj-desc">An Arduino-based speed detection system using IR sensors to monitor and record vehicle speeds in real-time. Explores hardware-software integration and data logging.</div>
+        <a href="#" class="proj-btn"><i class="fas fa-arrow-right"></i> View Project</a>
+      </div>
+      <div class="project-card reveal reveal-d2">
+        <div class="proj-icon b2">🌐</div>
+        <div class="proj-title">Portfolio Website</div>
+        <div class="proj-desc">A modern, fully responsive personal portfolio website built with pure HTML &amp; CSS — showcasing projects, skills, and professional information in an elegant aesthetic layout.</div>
+        <a href="#" class="proj-btn"><i class="fas fa-arrow-right"></i> View Project</a>
+      </div>
+      <div class="project-card reveal reveal-d3">
+        <div class="proj-icon b3">📊</div>
+        <div class="proj-title">Data Dashboard (Tableau)</div>
+        <div class="proj-desc">An interactive Tableau dashboard built to visualize and analyze datasets, presenting key trends and insights through charts, filters, and clean visual storytelling.</div>
+        <a href="#" class="proj-btn"><i class="fas fa-arrow-right"></i> View Project</a>
+      </div>
+      <div class="project-card reveal reveal-d4">
+        <div class="proj-icon b4">🗳️</div>
+        <div class="proj-title">Electronic Voting Machine</div>
+        <div class="proj-desc">A logic gates-based electronic voting machine circuit designed to simulate secure and accurate vote casting and counting, demonstrating digital logic fundamentals.</div>
+        <a href="#" class="proj-btn"><i class="fas fa-arrow-right"></i> View Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="bubbles">
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+  <div class="section-inner">
+    <div class="section-tag reveal"><i class="fas fa-trophy"></i> Milestones</div>
+    <h2 class="section-title reveal reveal-d1">Achievements &amp; <span>Highlights</span></h2>
+    <div class="divider reveal reveal-d1"></div>
+    <p class="section-desc reveal reveal-d2">Continuous learning milestones and academic contributions that have shaped my journey in Data Science.</p>
+    <div class="ach-grid">
+      <div class="ach-card reveal reveal-d1">
+        <div class="ach-icon a1"><i class="fab fa-python"></i></div>
+        <div>
+          <h4>Python Course Completion</h4>
+          <p>Successfully completed a comprehensive Python programming course covering data structures, OOP, and scripting for data analysis workflows.</p>
+        </div>
+      </div>
+      <div class="ach-card reveal reveal-d2">
+        <div class="ach-icon a2"><i class="fas fa-university"></i></div>
+        <div>
+          <h4>College Tech Events</h4>
+          <p>Actively participated in technical events, hackathons, and exhibitions at MITAOE, gaining hands-on experience and peer collaboration skills.</p>
+        </div>
+      </div>
+      <div class="ach-card reveal reveal-d3">
+        <div class="ach-icon a3"><i class="fas fa-chart-pie"></i></div>
+        <div>
+          <h4>Tableau Proficiency</h4>
+          <p>Learned and applied Tableau for building interactive data dashboards, mastering visual analytics and storytelling with real datasets.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- CONTACT -->
+<section id="contact">
+  <div class="bubbles">
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+  <div class="section-inner">
+    <div class="section-tag reveal"><i class="fas fa-envelope"></i> Get In Touch</div>
+    <h2 class="section-title reveal reveal-d1">Let's <span>Connect</span></h2>
+    <div class="divider reveal reveal-d1"></div>
+    <p class="section-desc reveal reveal-d2">Have a project idea or just want to say hello? Feel free to reach out — I'm always open to new conversations and opportunities.</p>
+    <div class="contact-layout">
+      <div class="contact-info reveal reveal-d2">
+        <h3>Contact Information</h3>
+        <p>Feel free to reach out via email or phone. I'll get back to you as soon as possible.</p>
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+          <div class="ci-text">
+            <span>Email Address</span>
+            <strong>202501120167@mitaoe.ac.in</strong>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fas fa-phone"></i></div>
+          <div class="ci-text">
+            <span>Phone Number</span>
+            <strong>+91 91127 37302</strong>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="ci-text">
+            <span>College</span>
+            <strong>MIT Academy of Engineering, Pune</strong>
+          </div>
+        </div>
+      </div>
+      <div class="reveal reveal-d3">
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="John Doe">
+            </div>
+            <div class="form-group">
+              <label>Your Email</label>
+              <input type="email" placeholder="john@example.com">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="Project Collaboration...">
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Hello Soham, I'd love to connect about..."></textarea>
+          </div>
+          <button class="form-btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer>
+  <div class="footer-socials">
+    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+    <a href="mailto:202501120167@mitaoe.ac.in" class="social-link"><i class="fas fa-envelope"></i></a>
+  </div>
+  <p>© 2026 <strong>Soham Bodke</strong> | All Rights Reserved · Made with <span style="color:#38bdf8;">♥</span> at MITAOE</p>
+</footer>
+ 
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  reveals.forEach(r => io.observe(r));
+</script>
+</body>
+</html>
